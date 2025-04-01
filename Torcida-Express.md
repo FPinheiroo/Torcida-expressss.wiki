@@ -85,25 +85,45 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ![image](https://github.com/user-attachments/assets/c7f2c38d-dfdc-4e21-848c-78d0d5d60a47)
 ### Tela inicial, usuário seleciona seu time preferido.
 
+
+
 ![image](https://github.com/user-attachments/assets/73e52449-3e8a-4901-9393-d7e7accb7e17)
 ### Tela de seleção de partida/ voo.
+
+
 
 ![image](https://github.com/user-attachments/assets/2c6fbe70-02d7-4b9e-af94-9af879aee44a)
 ### Tela para seleção de assento.
 
+
+
 ![image](https://github.com/user-attachments/assets/32a05f9e-bfb8-4dc0-98c2-40e85385c91a)
 ### Tela com detalhes do voo.
+
+
 
 ![image](https://github.com/user-attachments/assets/c30d9609-150b-41d5-8567-04c203cceead)
 ### Tela de cadastro
 
+
+
 ![image](https://github.com/user-attachments/assets/fe27da60-9b9d-47c3-a375-37e50ee9b64c)
 ### Tela de login.
 
-![image](https://github.com/user-attachments/assets/0599a3ae-463b-4985-a482-2b04274bcd2b)
 
 
 ![image](https://github.com/user-attachments/assets/5dddbe80-4228-45b1-9b64-6ad38a3bc398)
+### Calendário de partidas
+
+
+
+![image](https://github.com/user-attachments/assets/0599a3ae-463b-4985-a482-2b04274bcd2b)
+### Tela de confirmação de pagamento
+
+
+
+
+
 
 
 
