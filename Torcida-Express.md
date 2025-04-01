@@ -41,6 +41,47 @@ Pós-venda: Suporte ao usuário, promoções e parcerias com os clubes
 
 **Justificativa**: O modelo incremental é ideal para o desenvolvimento do Torcida Express, pois permite entregar partes funcionais do sistema de forma gradual, começando por funcionalidades básicas como agendamento de viagens e venda de passagens. À medida que os requisitos evoluem, é possível incorporar novos incrementos, como promoções personalizadas, integração com clubes e check-in automático. Isso garante flexibilidade, rápida entrega de valor e maior adaptabilidade às mudanças de mercado e feedback dos usuários.
 
+## Stakeholders do Software 
+
+![image](https://github.com/user-attachments/assets/6ebbd653-709d-43ff-865a-bd0cb156bffb)
+
+## Técnica de Coleta de Requisitos 
+
+**Técnica utilizada**: Formulários online para usuários e entrevistas com stakeholders estratégicos.
+
+**Justificativa**: A utilização de formulários estruturados é apropriada para coletar informações detalhadas de um grande número de usuários, como torcedores e viajantes, de forma prática e eficiente. Essa técnica permite obter dados quantitativos sobre as preferências, expectativas e necessidades do público-alvo, otimizando o tempo e os recursos do projeto. Além disso, serão realizadas entrevistas com stakeholders estratégicos, como representantes dos clubes e empresas parceiras, para esclarecer pontos específicos e garantir que os requisitos do sistema estejam alinhados aos objetivos do negócio.
+
+## Requisitos do Software 
+Nesta seção serão detalhados os requisitos funcionais e não funcionais.
+### Requisitos Funcionais
+
+•	RF1: O sistema deve permitir ao usuário buscar pacotes de viagem com base no time e data da partida.
+•	RF2: O sistema deve exibir os detalhes do pacote (voo, ingresso, preço).
+•	RF3: O sistema deve permitir que o usuário efetue o login e realize o cadastro.
+•	RF4: O sistema deve permitir a compra do pacote de viagem.
+•	RF5: O sistema deve enviar as passagens e ingressos por e-mail e SMS.
+•	RF6: O sistema deve exibir promoções e ofertas personalizadas.
+•	RF7: O sistema deve permitir ao administrador cadastrar novos pacotes e editar existentes.
+
+### Requisitos não funcionais
+
+•	RNF1: O sistema deve estar disponível 99% do tempo (alta disponibilidade).
+•	RNF2: O sistema deve garantir a segurança dos dados pessoais e de pagamento dos usuários utilizando de protocolos de criptografia e autenticação de dois fatores.
+•	RNF3: A interface deve ser intuitiva e responsiva para dispositivos móveis.
+•	RNF4: O tempo de resposta para buscas deve ser inferior a 3 segundos.
+•	RNF5: O sistema deve ser interoperável com APIs de companhias aéreas e sistemas de venda de ingressos.
+
+
+## Regras de Negócio
+
+•	RN01: Cada pacote de viagem deve conter voo de ida e volta, ingresso do jogo e preço final fechado.
+•	RN02: O sistema só exibirá pacotes com disponibilidade de assentos e ingressos.
+•	RN03: A compra só pode ser realizada por usuários cadastrados.
+•	RN04: Cancelamentos são permitidos até 72 horas antes da partida.
+•	RN05: O sistema deve aplicar automaticamente promoções quando disponíveis.
+
+
+
 
 
 
