@@ -58,12 +58,19 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ### Requisitos Funcionais
 
 •	RF1: O sistema deve permitir ao usuário buscar pacotes de viagem com base no time e data da partida.
+
 •	RF2: O sistema deve exibir os detalhes do pacote (voo, ingresso, preço).
+
 •	RF3: O sistema deve permitir que o usuário efetue o login e realize o cadastro.
+
 •	RF4: O sistema deve permitir a compra do pacote de viagem.
+
 •	RF5: O sistema deve enviar as passagens e ingressos por e-mail e SMS.
+
 •	RF6: O sistema deve exibir promoções e ofertas personalizadas.
+
 •	RF7: O sistema deve permitir ao administrador cadastrar novos pacotes e editar existentes.
+
 
 ### Requisitos não funcionais
 
