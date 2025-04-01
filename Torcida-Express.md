@@ -36,5 +36,17 @@ Pós-venda: Suporte ao usuário, promoções e parcerias com os clubes
 
 ![image](https://github.com/user-attachments/assets/f3ea665c-0df6-466e-aecc-66b7cbcf9f9d)
 
+![image](https://github.com/user-attachments/assets/c7f2c38d-dfdc-4e21-848c-78d0d5d60a47)
+
+![image](https://github.com/user-attachments/assets/73e52449-3e8a-4901-9393-d7e7accb7e17)
+
+![image](https://github.com/user-attachments/assets/2c6fbe70-02d7-4b9e-af94-9af879aee44a)
+
+![image](https://github.com/user-attachments/assets/32a05f9e-bfb8-4dc0-98c2-40e85385c91a)
+
+![image](https://github.com/user-attachments/assets/0599a3ae-463b-4985-a482-2b04274bcd2b)
+
+
+
 
 
