@@ -38,7 +38,6 @@ Pós-venda: Suporte ao usuário, promoções e parcerias com os clubes
 
 ![image](https://github.com/user-attachments/assets/f3ea665c-0df6-466e-aecc-66b7cbcf9f9d)
 
-![image](https://github.com/user-attachments/assets/40379368-a8c3-43ef-b52f-946053246681)
 
 
 ## Modelo de Processo de Software
@@ -141,6 +140,9 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ![image](https://github.com/user-attachments/assets/0599a3ae-463b-4985-a482-2b04274bcd2b)
 ### Tela de confirmação de pagamento
+
+![image](https://github.com/user-attachments/assets/40379368-a8c3-43ef-b52f-946053246681)
+### Tela de check-in
 
 
 
