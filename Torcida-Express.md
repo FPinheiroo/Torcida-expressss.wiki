@@ -26,7 +26,7 @@ Pós-venda: Suporte ao usuário, promoções e parcerias com os clubes
 
 ![image](https://github.com/user-attachments/assets/d3135cef-f759-4087-859f-0aeda2af413a)
 
-## 3.1.1	Detalhamento das tarefas do processo 
+## Detalhamento das tarefas do processo 
 
 ![image](https://github.com/user-attachments/assets/cf05bd92-2000-4ddc-996b-6dfe6be23c1c)
 
@@ -80,10 +80,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 •	RN04: Cancelamentos são permitidos até 72 horas antes da partida.
 •	RN05: O sistema deve aplicar automaticamente promoções quando disponíveis.
 
-
-
-
-
+## Protótipos
 
 ![image](https://github.com/user-attachments/assets/c7f2c38d-dfdc-4e21-848c-78d0d5d60a47)
 
