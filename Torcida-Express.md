@@ -171,6 +171,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 **Critério de aceitação**: O sistema deve permitir ao administrador criar novos pacotes e alterar informações dos pacotes já cadastrados
 
 
+![image](https://github.com/user-attachments/assets/2b6f095b-808f-4742-a413-2a70a9c052d5)
 
 
 
