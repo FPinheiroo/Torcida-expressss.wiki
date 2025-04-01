@@ -1,3 +1,5 @@
+
+***
 # Welcome to the Torcida-express wiki!
 
 ## 	Descrição do Negócio do Projeto
@@ -122,15 +124,6 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 
 
-
-
-
-
-
-
-
-
-
 ## Histórias de Usuário 
 
 •  **H1**: Como torcedor, eu quero buscar pacotes de viagem com base no time e na data do jogo, para que eu possa acompanhar meu time com facilidade.
@@ -157,3 +150,5 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 
 
+
+***
