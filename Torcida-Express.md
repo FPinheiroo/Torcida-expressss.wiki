@@ -38,6 +38,9 @@ Pós-venda: Suporte ao usuário, promoções e parcerias com os clubes
 
 ![image](https://github.com/user-attachments/assets/f3ea665c-0df6-466e-aecc-66b7cbcf9f9d)
 
+![image](https://github.com/user-attachments/assets/40379368-a8c3-43ef-b52f-946053246681)
+
+
 ## Modelo de Processo de Software
 **Modelo escolhido**: Modelo incremental
 
