@@ -96,25 +96,25 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ## Histórias de Usuário 
 
-•  H1: Como torcedor, eu quero buscar pacotes de viagem com base no time e na data do jogo, para que eu possa acompanhar meu time com facilidade.
+•  **H1**: Como torcedor, eu quero buscar pacotes de viagem com base no time e na data do jogo, para que eu possa acompanhar meu time com facilidade.
 **Critério de aceitação**: O sistema deve permitir que o usuário selecione um time e uma data, exibindo apenas os pacotes correspondentes.
 
-•  H2: Como usuário, eu quero visualizar os detalhes do pacote de viagem, para saber exatamente o que está incluso antes de comprar.
+•  **H2**: Como usuário, eu quero visualizar os detalhes do pacote de viagem, para saber exatamente o que está incluso antes de comprar.
 **Critério de aceitação**: O sistema deve exibir informações do voo, ingresso do jogo e preço do pacote ao acessar os detalhes.
 
-•  H3: Como usuário, eu quero realizar login ou cadastro na plataforma, para poder comprar pacotes e gerenciar minhas reservas.
+•  **H3**: Como usuário, eu quero realizar login ou cadastro na plataforma, para poder comprar pacotes e gerenciar minhas reservas.
 **Critério de aceitação**: O sistema deve permitir que o usuário se autentique via e-mail e senha, ou realize um novo cadastro com dados obrigatórios.
 
-•  H4: Como usuário, eu quero comprar um pacote de viagem, para garantir minha presença no jogo.
+•  **H4**: Como usuário, eu quero comprar um pacote de viagem, para garantir minha presença no jogo.
 **Critério de aceitação**: O sistema deve permitir a seleção do pacote e a finalização da compra, gerando um comprovante.
 
-•  H5: Como usuário, eu quero receber minhas passagens e ingressos por e-mail ou SMS, para ter acesso rápido aos documentos.
+•  **H5**: Como usuário, eu quero receber minhas passagens e ingressos por e-mail ou SMS, para ter acesso rápido aos documentos.
 **Critério de aceitação**: Após a confirmação da compra, o sistema deve enviar automaticamente as passagens e ingressos para o e-mail ou número de celular do usuário.
 
-•  H6: Como usuário, eu quero visualizar promoções e ofertas personalizadas, para aproveitar descontos nos pacotes de viagem.
+•  **H6**: Como usuário, eu quero visualizar promoções e ofertas personalizadas, para aproveitar descontos nos pacotes de viagem.
 **Critério de aceitação**: O sistema deve exibir na tela inicial as promoções ativas e ofertas relacionadas ao histórico do usuário.
 
-•  H7: Como administrador, eu quero cadastrar e editar pacotes de viagem, para manter a plataforma sempre atualizada com novos jogos e ofertas.
+•  **H7**: Como administrador, eu quero cadastrar e editar pacotes de viagem, para manter a plataforma sempre atualizada com novos jogos e ofertas.
 **Critério de aceitação**: O sistema deve permitir ao administrador criar novos pacotes e alterar informações dos pacotes já cadastrados
 
 
