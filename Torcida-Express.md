@@ -145,6 +145,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ### Tela de check-in
 
 
+### Tela de configuração
 
 ## Histórias de Usuário 
 
