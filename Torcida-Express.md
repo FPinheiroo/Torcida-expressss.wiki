@@ -102,6 +102,9 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ![image](https://github.com/user-attachments/assets/5dddbe80-4228-45b1-9b64-6ad38a3bc398)
 
+![image](https://github.com/user-attachments/assets/c30d9609-150b-41d5-8567-04c203cceead)
+
+
 
 
 
