@@ -144,7 +144,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ![image](https://github.com/user-attachments/assets/40379368-a8c3-43ef-b52f-946053246681)
 ### Tela de check-in
 
-
+![image](https://github.com/user-attachments/assets/2b6f095b-808f-4742-a413-2a70a9c052d5)
 ### Tela de configuração
 
 ## Histórias de Usuário 
@@ -171,7 +171,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 **Critério de aceitação**: O sistema deve permitir ao administrador criar novos pacotes e alterar informações dos pacotes já cadastrados
 
 
-![image](https://github.com/user-attachments/assets/2b6f095b-808f-4742-a413-2a70a9c052d5)
+
 
 
 
