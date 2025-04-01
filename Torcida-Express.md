@@ -83,6 +83,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ## Protótipos
 
 ![image](https://github.com/user-attachments/assets/c7f2c38d-dfdc-4e21-848c-78d0d5d60a47)
+### Tela inicial, usuário seleciona seu time preferido
 
 ![image](https://github.com/user-attachments/assets/73e52449-3e8a-4901-9393-d7e7accb7e17)
 
