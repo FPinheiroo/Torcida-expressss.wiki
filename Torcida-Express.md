@@ -75,19 +75,29 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 ### Requisitos não funcionais
 
 •	RNF1: O sistema deve estar disponível 99% do tempo (alta disponibilidade).
+
 •	RNF2: O sistema deve garantir a segurança dos dados pessoais e de pagamento dos usuários utilizando de protocolos de criptografia e autenticação de dois fatores.
+
 •	RNF3: A interface deve ser intuitiva e responsiva para dispositivos móveis.
+
 •	RNF4: O tempo de resposta para buscas deve ser inferior a 3 segundos.
+
 •	RNF5: O sistema deve ser interoperável com APIs de companhias aéreas e sistemas de venda de ingressos.
+
 
 
 ## Regras de Negócio
 
 •	RN01: Cada pacote de viagem deve conter voo de ida e volta, ingresso do jogo e preço final fechado.
+
 •	RN02: O sistema só exibirá pacotes com disponibilidade de assentos e ingressos.
+
 •	RN03: A compra só pode ser realizada por usuários cadastrados.
+
 •	RN04: Cancelamentos são permitidos até 72 horas antes da partida.
+
 •	RN05: O sistema deve aplicar automaticamente promoções quando disponíveis.
+
 
 ## Protótipos
 
