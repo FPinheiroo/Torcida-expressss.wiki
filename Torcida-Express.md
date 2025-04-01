@@ -94,6 +94,9 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ![image](https://github.com/user-attachments/assets/5dddbe80-4228-45b1-9b64-6ad38a3bc398)
 
+![image](https://github.com/user-attachments/assets/fe27da60-9b9d-47c3-a375-37e50ee9b64c)
+
+
 ## Histórias de Usuário 
 
 •  **H1**: Como torcedor, eu quero buscar pacotes de viagem com base no time e na data do jogo, para que eu possa acompanhar meu time com facilidade.
