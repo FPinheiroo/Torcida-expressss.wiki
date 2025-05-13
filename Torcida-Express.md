@@ -170,6 +170,27 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 •  **H7**: Como administrador, eu quero cadastrar e editar pacotes de viagem, para manter a plataforma sempre atualizada com novos jogos e ofertas.
 **Critério de aceitação**: O sistema deve permitir ao administrador criar novos pacotes e alterar informações dos pacotes já cadastrados
 
+## Diagrama de contexto
+
+![image](https://github.com/user-attachments/assets/56de6d49-371e-4d77-a598-b2d491aa883b)
+
+## Diagrama de casos de uso 
+
+![image](https://github.com/user-attachments/assets/e0668376-b8ad-4814-be6f-0d9ee6bd985d)
+
+## Especificação de Casos de Uso
+
+![image](https://github.com/user-attachments/assets/75fc751c-4760-49de-bfe4-fa3fb53fd1e7)
+
+## Modelo de Domínio
+
+![image](https://github.com/user-attachments/assets/bb66dc95-fe62-4671-b91b-03465fae1319)
+
+## Descrição das Classes de Domínio
+
+![image](https://github.com/user-attachments/assets/788e0a8b-4b2f-4ea5-a08d-e93d2462a1f9)
+
+
 
 
 
