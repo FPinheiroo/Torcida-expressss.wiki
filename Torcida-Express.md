@@ -174,22 +174,121 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ![image](https://github.com/user-attachments/assets/56de6d49-371e-4d77-a598-b2d491aa883b)
 
+
 ## Diagrama de casos de uso 
 
 ![Novo mural](https://github.com/user-attachments/assets/5d1de0d1-340f-49cc-8569-ccbb4efe5291)
+
 
 ## Especificação de Casos de Uso
 
 ![image](https://github.com/user-attachments/assets/a52c72ea-9ec6-4f88-a854-08a519a1e07f)
 
+
 ## Modelo de Domínio
 
 ![Modelo Conceitual](https://github.com/user-attachments/assets/f898e9ff-feff-45dd-91c6-3cc43002b7c1)
+
 
 ## Descrição das Classes de Domínio
 
 ![image](https://github.com/user-attachments/assets/8f844ad0-c171-487d-ab90-a28207c8777d)
 
+
+## Escolha de Padrões Arquiteturais
+
+### **Arquitetura em camadas**:
+
+A arquitetura em camadas foi escolhida no nosso projeto por ser um padrão organizado e
+alinhado com os princípios de estrutura, clareza e separação de responsabilidade, conforme
+estudado.
+
+Ela é dividida em 3 partes principais e independentes:
+
+• Camada de apresentação: responsável pela interface com o usuário (ex: telas de
+login, busca de pacotes, detalhes de viagem);
+
+• Camada de lógica de negócio: centraliza as regras e decisões do sistema (ex:
+aplicação de promoções, validação de login, verificação de disponibilidade);
+
+• Camada de acesso a dados: trata da comunicação com o banco de dados (ex:
+armazenar usuários, pacotes e compras).
+Essa organização facilita a manutenção, a escalabilidade e os testes, além de permitir que
+as camadas sejam desenvolvidas e evoluídas de forma independente.
+
+### **Arquitetura MVC**:
+
+ Além da arquitetura em camadas, o projeto Torcida Express também adota o padrão
+MVC (Model-View-Controller) por ser amplamente utilizado no desenvolvimento de
+aplicações web e por promover uma separação clara de responsabilidades entre os
+componentes da aplicação.
+
+O padrão MVC é dividido em três componentes principais:
+
+• Model (Modelo): representa a estrutura dos dados e a lógica de negócio relacionada.
+No Torcida Express, o Model é responsável por representar entidades como usuários,
+pacotes de viagem, clubes e reservas, incluindo regras como cálculo de valores
+promocionais ou verificação de disponibilidade
+
+• View (Visão): é a camada responsável pela apresentação dos dados ao usuário. No
+projeto, a View compreende as interfaces visuais, como telas de cadastro, seleção de
+pacotes, confirmação de compra, etc., garantindo uma boa experiência de navegação.
+
+• Controller (Controlador): atua como intermediário entre o Model e a View,
+processando as ações do usuário e atualizando os modelos e as interfaces conforme
+necessário. No Torcida Express, o Controller coordena ações como login, busca de
+pacotes disponíveis e confirmação de reservas.
+
+O padrão MVC foi escolhido por facilitar a manutenção e a escalabilidade do sistema, já que
+alterações na interface (View) não afetam diretamente a lógica (Model), e vice-versa. Além
+disso, ele é compatível com frameworks modernos e permite o desenvolvimento paralelo por
+equipes diferentes (ex: uma equipe pode trabalhar na interface enquanto outra trabalha na
+lógica de negócios). Isso é especialmente útil para o crescimento do sistema e para possíveis
+integrações futuras com aplicativos móveis ou APIs externas.
+
+## Projeto de Arquitetura
+
+![arquitetura em camadas](https://github.com/user-attachments/assets/dec79ba7-788b-4a94-89a2-d3bc471ecfa1)
+
+
+## Requisitos não funcionais
+
+**RNF1**: Alta disponibilidade
+
+A separação das responsabilidades entre as camadas facilita a aplicação de estratégias de tolerância a falhas e
+balanceamento de carga, melhorando ainda mais a disponibilidade.
+
+**RNF2**: Segurança da informação
+
+A proteção dos dados pessoais e financeiros dos usuários deve ser uma prioridade, implementando-se protocolos
+de criptografia para o armazenamento e a transmissão segura de informações sensíveis. Além disso, o sistema
+deve utilizar autenticação em dois fatores (2FA) para reforçar a segurança nas operações de login e compra. A
+arquitetura em camadas isola a lógica de segurança e autenticação, enquanto o padrão MVC permite centralizar
+estas funções na camada de controle, facilitando a manutenção e atualização das políticas de segurança.
+
+**RNF3**: Interface responsiva e intuitiva
+
+A camada de apresentação deve proporcionar uma experiência de usuário intuitiva, com interfaces responsivas
+que se adaptem a diferentes tamanhos e tipos de dispositivos (smartphones, tablets e desktops). Isso é essencial
+para o público-alvo do Torcida Express, que pode acessar o sistema em diferentes contextos, como durante
+viagens ou em estádios. O padrão MVC favorece essa separação, permitindo que a camada de visualização seja
+desenvolvida e atualizada de forma independente da lógica de negócios.
+
+**RNF4**: Desempenho
+
+As operações críticas do sistema, como busca de pacotes de viagem e processamento de compras, devem
+apresentar um tempo de resposta inferior a 3 segundos para garantir fluidez na navegação e evitar a frustração
+dos usuários. O uso da arquitetura em camadas facilita a aplicação de técnicas de otimização, como caching na
+camada de dados e balanceamento de carga na infraestrutura, além de permitir que cada camada seja ajustada de
+forma específica para desempenho.
+
+**RNF5**: Interoperabilidade
+
+O sistema deve ser projetado para integrar-se facilmente com APIs externas, como aquelas oferecidas por
+companhias aéreas e plataformas de venda de ingressos. Essa interoperabilidade é essencial para automatizar
+processos e garantir que os pacotes oferecidos estejam sempre atualizados quanto à disponibilidade de passagens
+e ingressos. A arquitetura modular em camadas, combinada ao padrão MVC, facilita o desenvolvimento e a
+manutenção dessas integrações, mantendo o código desacoplado e organizado.
 
 
 
