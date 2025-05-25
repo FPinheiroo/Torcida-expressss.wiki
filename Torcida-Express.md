@@ -180,16 +180,15 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ## Especificação de Casos de Uso
 
-![image](https://github.com/user-attachments/assets/75fc751c-4760-49de-bfe4-fa3fb53fd1e7)
+![image](https://github.com/user-attachments/assets/a52c72ea-9ec6-4f88-a854-08a519a1e07f)
 
 ## Modelo de Domínio
 
-![image](https://github.com/user-attachments/assets/bb66dc95-fe62-4671-b91b-03465fae1319)
+![Modelo Conceitual](https://github.com/user-attachments/assets/f898e9ff-feff-45dd-91c6-3cc43002b7c1)
 
 ## Descrição das Classes de Domínio
 
-![image](https://github.com/user-attachments/assets/788e0a8b-4b2f-4ea5-a08d-e93d2462a1f9)
-
+![image](https://github.com/user-attachments/assets/8f844ad0-c171-487d-ab90-a28207c8777d)
 
 
 
