@@ -176,7 +176,7 @@ Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 ## Diagrama de casos de uso 
 
-![image](https://github.com/user-attachments/assets/e0668376-b8ad-4814-be6f-0d9ee6bd985d)
+![Novo mural](https://github.com/user-attachments/assets/5d1de0d1-340f-49cc-8569-ccbb4efe5291)
 
 ## Especificação de Casos de Uso
 
